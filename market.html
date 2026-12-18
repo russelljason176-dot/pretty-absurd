@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-2R6JZW1R9L"></script>
+  <!-- Google tag (gtag.js): loaded after the page has finished loading so it doesn't compete with the photos -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', 'G-2R6JZW1R9L');
+    window.addEventListener('load', function () {
+      var g = document.createElement('script'); g.async = true;
+      g.src = 'https://www.googletagmanager.com/gtag/js?id=G-2R6JZW1R9L';
+      document.head.appendChild(g);
+    });
   </script>
   <meta charset="UTF-8">
   <meta name="robots" content="noindex, follow">
@@ -32,7 +36,8 @@
   <title>Welcome, market girls — Pretty Absurd</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@400;500;700&display=swap"></noscript>
   <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/nav.css">
@@ -125,9 +130,9 @@
       <p class="mkt__intro">Thank you for stopping by! Every bag is handmade by me, Kaylah, in Pretoria. Each fabric is limited, so when a colour&rsquo;s gone, it&rsquo;s gone.</p>
 
       <ul class="mkt__grid" role="list">
-        <li><a href="collection.html?utm_source=rosebank_market&amp;utm_medium=qr&amp;utm_campaign=dec2026" data-track="bag_divine"><img src="assets/images/bags/sm/shoulder-lilac-1.webp" alt="Divine brocade bag by Pretty Absurd" width="600" height="800" loading="eager" decoding="async"><span>Divine</span></a></li>
-        <li><a href="collection.html?utm_source=rosebank_market&amp;utm_medium=qr&amp;utm_campaign=dec2026" data-track="bag_candy"><img src="assets/images/bags/sm/knot-fringe-lilac-3.webp" alt="Candy brocade bag by Pretty Absurd" width="600" height="800" loading="eager" decoding="async"><span>Candy</span></a></li>
-        <li><a href="collection.html?utm_source=rosebank_market&amp;utm_medium=qr&amp;utm_campaign=dec2026" data-track="bag_edie"><img src="assets/images/bags/sm/knot-lilac-1.webp" alt="Edie brocade bag by Pretty Absurd" width="600" height="800" loading="lazy" decoding="async"><span>Edie</span></a></li>
+        <li><a href="collection.html?utm_source=rosebank_market&amp;utm_medium=qr&amp;utm_campaign=dec2026" data-track="bag_divine"><img src="assets/images/market-divine.webp" alt="Divine brocade bag by Pretty Absurd" width="360" height="480" loading="eager" fetchpriority="high" decoding="async"><span>Divine</span></a></li>
+        <li><a href="collection.html?utm_source=rosebank_market&amp;utm_medium=qr&amp;utm_campaign=dec2026" data-track="bag_candy"><img src="assets/images/market-candy.webp" alt="Candy brocade bag by Pretty Absurd" width="360" height="480" loading="eager" decoding="async"><span>Candy</span></a></li>
+        <li><a href="collection.html?utm_source=rosebank_market&amp;utm_medium=qr&amp;utm_campaign=dec2026" data-track="bag_edie"><img src="assets/images/market-edie.webp" alt="Edie brocade bag by Pretty Absurd" width="360" height="480" loading="lazy" decoding="async"><span>Edie</span></a></li>
       </ul>
 
       <a class="mkt__btn mkt__btn--main" href="collection.html?utm_source=rosebank_market&amp;utm_medium=qr&amp;utm_campaign=dec2026" data-track="see_all_bags">See all the bags</a>
@@ -189,8 +194,6 @@
       </div>
     </div>
   </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
   <script>
